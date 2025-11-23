@@ -1,0 +1,20 @@
+
+@use './abstracts/variables' as var; 
+
+
+@use './components/formulario'; 
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+body {
+    @apply bg-gray-900 text-gray-50;
+    font-family: 'Arial', sans-serif;    
+    margin: 0;
+    padding: 0;
+}
+

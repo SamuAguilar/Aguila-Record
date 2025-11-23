@@ -1,0 +1,18 @@
+
+@use "sass:color"; 
+
+@use '../abstracts/variables' as var; 
+
+.boton-primario {
+
+    background-color: var.$color-primario; 
+    color: var.$color-fondo-oscuro; 
+    font-weight: bold;
+    padding: 0.75rem 1.5rem; 
+    border-radius: 0.5rem; 
+    transition: background-color 0.3s ease;
+
+    &:hover {
+        background-color: color.adjust(var.$color-primario, $lightness: -10%);
+    }
+}
